@@ -1,27 +1,85 @@
+# =============== Unity Generated Files ===============
 [Ll]ibrary/
 [Tt]emp/
 [Oo]bj/
 [Bb]uild/
 [Bb]uilds/
 [Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+SysInfo.txt
+*.stacktrace
+*.log
+*.dmp
+*.crash
+*.tmp
+*.bak
 
-# Visual Studio
+# =============== Build & Cache ===============
+[Bb]uildReport/
+[Uu]nityCache/
+[Bb]ackup*/
+[Ll]ightmapSnapshot/
+Assets/AssetStoreTools*
+Assets/StreamingAssets/aa*
+Assets/StreamingAssets/Addressables*
+ServerData/
+Assets/AddressableAssetsData/link.xml*
+Assets/Addressables_Temp*
+
+# =============== IDE / Editor Files ===============
 .vs/
+.idea/
+.gradle/
+.consulo/
 *.csproj
 *.unityproj
 *.sln
+*.suo
+*.tmp
 *.user
 *.userprefs
 *.pidb
 *.booproj
 *.svd
-
-# Unity3D generated files
-*.pidb.meta
 *.pdb
 *.mdb
+*.opendb
+*.VC.db
+*.VC.opendb
+*.DotSettings.user
 
-# Auto-generated VS/MD solution and project files
+# JetBrains Rider plugin
+[Aa]ssets/Plugins/Editor/JetBrains*
+
+# =============== Unity auto-generated files ===============
 ExportedObj/
-*.svd
+sysinfo.txt
+mono_crash.*
+crashlytics-build.properties
+InitTestScene*.unity*
 UnityHubSetup.exe
+
+# =============== OS Generated Files ===============
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =============== Package Manager ===============
+Packages/com.unity.analytics/
+Packages/com.unity.collab-proxy/
+Packages/com.unity.package-manager-ui/
+Packages/com.unity.test-framework/
+Packages/com.unity.timeline/
+
+# =============== Others ===============
+*.apk
+*.aab
+*.keystore
+*.jks
+*.apk.meta
+*.aab.meta
+*.keystore.meta
+*.jks.meta
